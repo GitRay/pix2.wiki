@@ -1,1 +1,1 @@
-Welcome to the pix2 wiki!
+[View Roadmap](https://github.com/GitRay/pix2/wiki/Roadmap)
