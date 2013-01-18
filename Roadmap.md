@@ -4,7 +4,7 @@
 * <del>Fix some potential security flaws.</del>
 * <del>Fix some obvious code portability issues.</del>
 * <del>Performance is just horrid when you enter a directory with many pictures which have not yet been indexed. I'm going to change things up a bit... supply an img link only if the picture already exists - otherwise send an img link that points to the image-creation script. This will probably be slower overall since each image will create a cgi request, but the page will start to load more quickly.</del>
-* Need to support auto-rotation of images according to their EXIF tags.
+* <del>Need to support auto-rotation of images according to their EXIF tags.</del>
 * Update the templates. Table-based layout is not the most smartphone-friendly thing, and I want this thing to look good on an iPhone/Android.
 * Begin to bring some of the improvements from QuickyPix over to Pix2. QuickyPix is, IMHO, written better than Pix was, but it is much larger and includes edit features that do not interest me.
 
