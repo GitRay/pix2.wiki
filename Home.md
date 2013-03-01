@@ -6,7 +6,7 @@ Since my current language of choice is Python, I decided to seek out a photo alb
 
 So I set out to resurrect Pix. So far I have improved the base Pix code a little to get it working out-of-the-box on my own Mac and on my own FreeBSD server, and with Apache's CGI support as well as the really-simple-to-debug-with "python -m CGIHTTPServer". I gave it a single configuration file instead of making you go into each class to search for global variables. I replaced delicate path juggling code with Python built-in os.path goodness. I fixed some potential security issues using system calls by switching to to the subprocess module. Now I will slowly bring over some of the better aspects of QuickyPix.
 
-I have tagged the last version of Pix (v1.3.1) as well as my altered version of it (v1.4.0). I will keep a bug-fix version of the 1.4.x series going indefinitely. My current plan to bring over QuickyPix changes will result in a new 2.x series of tags.
+I have tagged the last version of Pix (v1.3.1) as well as my altered version of it (v1.4.0). <del>I will keep a bug-fix version of the 1.4.x series going indefinitely.</del> I decided to release a v1.5.0, for several reasons. One, no one seems to be using this :) Two, the original Pix was a bit of a mess... old-fashioned table-based layout, HTML did not validate, etc. v1.5.0 is the last cgi-only version and the last version that will not do videos. <del>My current plan to bring over QuickyPix changes will result in a new 2.x series of tags.</del> I haven't actually dipped into the QuickyPix bucket much... I seem to be taking my own path. Still, the 2.x series will start with WGSI support and then add video.
 
 [View Roadmap](https://github.com/GitRay/pix2/wiki/Roadmap)
 
