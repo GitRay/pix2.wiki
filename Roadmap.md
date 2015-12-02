@@ -10,4 +10,5 @@
 
 ## Longer Term
 * <del>Pull in many improvements from the derivative "QuickyPix" album software. I have already sucked this software into the GIT repository on a different branch.</del> I'm not referring to QuickyPix all that much. I pulled in a little bit from it and got a few ideas, but I mostly want to diverge now.
-* Switch from a CGI to a WGSI application. I'll probably keep them as parallel versions for a while.
+* <del>Switch from a CGI to a WGSI application. I'll probably keep them as parallel versions for a while.</del> It is now a WSGI application. If you use it as CGI, it will still work by emulating WSGI.
+* Add support for videos. I want to make it kick off a video conversion if a web-sized video is not already present.
